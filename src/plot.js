@@ -92,7 +92,7 @@ function updateSc() {
 
 function f(x) {
 	// console.log(x);
-	return math.eval(userIn, { x });
+	return math.evaluate(userIn, { x });
 }
 
 window.onload = function() {
